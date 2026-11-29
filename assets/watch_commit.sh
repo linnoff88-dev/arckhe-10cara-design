@@ -13,8 +13,8 @@ done
 n=$(ls assets/img/*.png 2>/dev/null | wc -l)
 echo "[watch] $n imagens — commitando" >> assets/watch.log
 git add assets/img/*.png 2>/dev/null
-git -c user.name="inematds" -c user.email="nei.maldaner2014@gmail.com" \
-  commit -q -m "imagens: galeria de exemplos gerada com inemaimg (ERNIE)
+git -c user.name="linnoff88-dev" -c user.email="nei.maldaner2014@gmail.com" \
+  commit -q -m "imagens: galeria de exemplos gerada com arckheimg (ERNIE)
 
 Co-Authored-By: Claude Opus 4.8 (1M context) <noreply@anthropic.com>" >> assets/watch.log 2>&1
 git push -q origin master >> assets/watch.log 2>&1

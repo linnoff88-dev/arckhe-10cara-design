@@ -2,9 +2,9 @@
 
 > Uma pessoa, seis mundos visuais. Pacote de **10 prompts** que transformam um único personagem em arte surreal, ilustração-meme, render de loja de game, pôster de anime, promo estilo GTA e moda inspirada em sentai — sem perder a identidade.
 
-Curso/lead-magnet no formato **[INEMA.CLUB](https://inema.club)**.
+Curso/lead-magnet no formato **[ARCKHé AI](https://arckhe.club)**.
 
-🔗 **Acesse:** https://inematds.github.io/10cara-design/
+🔗 **Acesse:** https://linnoff88-dev.github.io/arckhe-10cara-design/
 
 ## O sistema
 
@@ -32,17 +32,17 @@ curso/trilha1/
   modulo-1-2.html          # Biblioteca dos 10 Prompts
   modulo-1-3.html          # Variações Extras & Como Reproduzir
 assets/
-  img/                     # Imagens de exemplo (geradas com inemaimg)
+  img/                     # Imagens de exemplo (geradas com arckheimg)
   prompts.json             # Prompts de geração das imagens
-  generate.py              # Script de geração (servidor local inemaimg)
+  generate.py              # Script de geração (servidor local arckheimg)
 ```
 
 ## Imagens de exemplo
 
-As 10 imagens da galeria foram geradas localmente com **[inemaimg](https://github.com/inematds)** usando o modelo **flux2-klein** (gratuito e bem rápido, 4 steps), text-to-image, sobre um personagem fictício consistente — ilustrando o mundo visual de cada prompt.
+As 10 imagens da galeria foram geradas localmente com **[arckheimg](https://github.com/linnoff88-dev)** usando o modelo **flux2-klein** (gratuito e bem rápido, 4 steps), text-to-image, sobre um personagem fictício consistente — ilustrando o mundo visual de cada prompt.
 
 > 😄 Nota honesta: como foi tudo no flux2-klein (de graça), a qualidade das imagens não é perfeita. É projeto de pesquisa/educação — com um modelo mais pesado dá pra subir bastante.
 
 ---
 
-10cara-design — Character Design Styles · **INEMA.CLUB** · 2026
+10cara-design — Character Design Styles · **ARCKHé AI** · 2026
