@@ -2,7 +2,7 @@
 
 > Uma pessoa, seis mundos visuais. Pacote de **10 prompts** que transformam um único personagem em arte surreal, ilustração-meme, render de loja de game, pôster de anime, promo estilo GTA e moda inspirada em sentai — sem perder a identidade.
 
-Curso/lead-magnet no formato **[ARCKHé AI](https://arckhe.club)**.
+Curso/lead-magnet no formato **[ARCKHé AI](https://linnoff88-dev.github.io/arckhe-10cara-design/)**.
 
 🔗 **Acesse:** https://linnoff88-dev.github.io/arckhe-10cara-design/
 
