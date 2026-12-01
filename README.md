@@ -1,8 +1,10 @@
+[![arckhe-10cara-design — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-10cara-design/)
+
 # 🎭 10cara-design — Character Design Styles
 
 > Uma pessoa, seis mundos visuais. Pacote de **10 prompts** que transformam um único personagem em arte surreal, ilustração-meme, render de loja de game, pôster de anime, promo estilo GTA e moda inspirada em sentai — sem perder a identidade.
 
-Curso/lead-magnet no formato **[ARCKHé AI](https://linnoff88-dev.github.io/arckhe-10cara-design/)**.
+Curso/lead-magnet no formato **[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-10cara-design)**.
 
 🔗 **Acesse:** https://linnoff88-dev.github.io/arckhe-10cara-design/
 
@@ -45,4 +47,4 @@ As 10 imagens da galeria foram geradas localmente com **[arckheimg](https://gith
 
 ---
 
-10cara-design — Character Design Styles · **ARCKHé AI** · 2026
+10cara-design — Character Design Styles · **ARCKHÉ AI** · 2026
